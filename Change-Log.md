@@ -1,8 +1,8 @@
 # DotMod 0.2
 ## DotMod 0.2b
 Work In Progress
-### Test
 ## DotMod 0.2a
+https://github.com/Dot-M134/ColdWaters-DotMod/releases/tag/v0.2a-beta
 # DotMod 0.1
 ## DotMod 0.1f
 Not Released
