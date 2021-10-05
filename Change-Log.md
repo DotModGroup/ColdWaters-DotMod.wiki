@@ -85,9 +85,28 @@ Models
 * Spearfish Torpedo added. Scratchbuilt by TheHappyYachter
 * Tigerfish Torpedo added. Scratchbuilt by TheHappyYachter
 * Mk 50 Torpedo added. Scratchbuilt by TheHappyYachter
+* Kobben model (Kitbash of a Tango)
+* Charles F. Adams kitbash by Senia
+* Ohio model converted by that_person and TheHappyYachter
+* Weapon Models by Electric Boat
+  * 65-76
+  * AT-2
+  * UMGT-1
+  * Mk-48 Mod 5
+  * RPK-2-53
+  * RPK-2-65
+  * RPK-6
 
 New Content
 * RPG Elements added to more campaigns
+* Player SAMs can target enemy aircraft and missiles, and, depending on the type of missile, also surface ships for a long-range ASuW weapon.
+* Old SS boats are faster on the surface
+* The AI no longer autodetects weapons if they do not know they are there
+* Fully functional surface to air missilies with ability to switch target type
+* Secondary SAM that works automatically and targets approaching missiles
+* Civilian vessels will mask a submarine's noise
+* CIWS will target aircraft
+* Deployable towed arrays (Originally developed for Epic Mod)
 
 Bug Fixes
 * Missing USN Transport Materials
