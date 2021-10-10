@@ -2,6 +2,10 @@
 ## DotMod 0.2b
 Work In Progress
 * Content TBD
+
+Bug Fixes
+* Campaign fixes; saves unfortunately broken by this fix.
+
 ## DotMod 0.2a
 https://github.com/Dot-M134/ColdWaters-DotMod/releases/tag/v0.2a-beta
 
