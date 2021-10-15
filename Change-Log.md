@@ -1,10 +1,39 @@
 # DotMod 0.2
 ## DotMod 0.2b
-Work In Progress
-* Content TBD
+**DANGER - DOT MOD 0.2b WILL BREAK YOUR SAVES FROM 0.2a!**
+https://github.com/Dot-M134/ColdWaters-DotMod/releases/tag/v0.2b-beta
 
-Bug Fixes
-* Campaign fixes; saves unfortunately broken by this fix.
+Models
+* (New) Barbel-class SSK by ElectricBoat with textures by Kevin DDSSTT
+* (New) Ohio-class SSBN by ElectricBoat with textures by Kevin DDSSTT
+* (New) Papa-class SSN by ElectricBoat with textures by Kevin DDSSTT
+* (New) Nimitz-class CVN by TheHappyYachter with textures by Kevin DDSSTT
+* (Updated) Trafalgar-class SSN now has 3 variants for different time periods and updated textures by KevinDDSSTT. It also recieves custom cavitation effects
+* (Updated) Nautilus-class SSN has improved load speed
+* (Updated) Tigerfish torpedo textures, Spearfish and Mk 8 Torpedo Materials
+* (Updated) Sounds by Misfit for Iowa BB guns
+* (Updated) Sounds by Misfit for USN Surface Sonars
+* (Fix) Type 21 now has colliders, profile, and sound.
+* (Fix) Trafalgar-class now has proper Damage Mesh
+
+Data
+* (Fix) Range Corrections for some weapons
+* (Fix) Iowa BB size data
+* (Fix) Campaign Waypoints - **THIS IS SAVE GAME BREAKING**
+
+UI
+* (New) New sprites for Weapons
+* (New) Barbel DC Image by SteelShark
+* (New) Papa DC Image by SteelShark
+* (New) Papa profile images
+* (Fix) Typos fixed
+
+Single Missions
+* (New) 5 new missions contributed by that_person
+
+Code
+* (New) Additional Debug Information
+* (Fix) RBU Bugs fixed
 
 ## DotMod 0.2a
 https://github.com/Dot-M134/ColdWaters-DotMod/releases/tag/v0.2a-beta
