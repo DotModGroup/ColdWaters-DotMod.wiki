@@ -32,9 +32,6 @@ UI
 
 Code
 * (New) Additional Debug Information
-* (Fix) Player RBU Bugs fixed
-* (Fix) Rationalised some Error codes
-* (Fix) Applied Christmas Spirit (and Christmas Spirits for those of drinking age)
 * (New) Sorting of Vessels Implemented
 * (New) Sorting of Weapons Implemented
 * (New) Weapons.txt file deprecated and removed
@@ -42,12 +39,16 @@ Code
 * (New) Allow multiple sensor files
 * (New) Allow definition of Hull Prefixes through text files
 * (New) Support of ingame addon management
-* (Fix) Bugfixes for missiles without all effect types
 * (New) Tracer for CIWS can be adjusted and Audio Clip can be changed
 * (New) Noisemaker logic and values
+* (New) Removed vessel list
+* (Fix) Player RBU Bugs fixed
+* (Fix) Rationalised some Error codes
+* (Fix) Applied Christmas Spirit (and Christmas Spirits for those of drinking age)
+* (Fix) Bugfixes for missiles without all effect types
 * (Fix) Min speed for Towed Array reduced
 * (Fix) Enchanced Wake Homing torpedo behavior, fixed bug that could cause jamming of WH torpedoes
-* (New) Removed vessel list
+
 
 # DotMod 0.2
 ## DotMod 0.2b
