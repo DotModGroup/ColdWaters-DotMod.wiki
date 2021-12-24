@@ -3,6 +3,8 @@
 
 https://github.com/Dot-M134/ColdWaters-DotMod/releases/tag/v0.3a-beta
 
+Special thanks for 0.3a to our new little group of Beta Testers: Cmdr SCF_01, General_Dave_1, Mapashelas, RedFor best for, trenchgun91, and 🌸杏奈女帝🇯🇵
+
 Models
 * (New) Ticonderoga-class CG by ElectricBoat, customised by TheHappyYachter and with textures by Kevin DDSSTT (Team effort!)
 * (New) Type 42/City-class DDG by TheHappyYachter with textures by Kevin DDSSTT
