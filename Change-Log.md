@@ -1,3 +1,54 @@
+# DotMod 0.3
+## DotMod 0.3a
+
+https://github.com/Dot-M134/ColdWaters-DotMod/releases/tag/v0.3a-beta
+
+Models
+* (New) Ticonderoga-class CG by ElectricBoat, customised by TheHappyYachter and with textures by Kevin DDSSTT (Team effort!)
+* (New) Type 42/City-class DDG by TheHappyYachter with textures by Kevin DDSSTT
+* (New) Gearing-class DD  by TheHappyYachter with textures by Kevin DDSSTT
+* (New) RUM-139 by TheHappyYachter with textures by Kevin DDSSTT
+* (New) Sea Dart by TheHappyYachter
+* (Fix) New textures for the Virginia-class by Kevin DDSSTT
+* (Fix) Ohio-class texture resolution
+
+Data
+* (Fix) Added new vessels to Campaigns
+* (Fix) Merged USSR Campaigns
+* (Fix) Yandex auto translations of Russian Language Campaign (Anglicisation in progress)
+* (Fix) Some additional Russian Translations of English
+* (Fix) Campaign data for Campaign 2 and 4
+* (Fix) Standard Missile Variants for Ticonderogas and ex-Terrier vessels
+* (Fix) Tweaked some vessel noise values
+* (Fix) Correct vessel variants in campaigns
+* (Fix) Loadout issues in some subs
+
+UI
+* (New) New sprites for Weapons by SteelShark
+* (New) Delta III DC Image by SteelShark
+* (New) Ohio DC Image by SteelShark
+* (New) Addon Management UI
+* (New) Ship profiles forVirginia, T21, and T42 by SteelShark
+
+Code
+* (New) Additional Debug Information
+* (Fix) Player RBU Bugs fixed
+* (Fix) Rationalised some Error codes
+* (Fix) Applied Christmas Spirit (and Christmas Spirits for those of drinking age)
+* (New) Sorting of Vessels Implemented
+* (New) Sorting of Weapons Implemented
+* (New) Weapons.txt file deprecated and removed
+* (New) Allow multiple sensor description files
+* (New) Allow multiple sensor files
+* (New) Allow definition of Hull Prefixes through text files
+* (New) Support of ingame addon management
+* (Fix) Bugfixes for missiles without all effect types
+* (New) Tracer for CIWS can be adjusted and Audio Clip can be changed
+* (New) Noisemaker logic and values
+* (Fix) Min speed for Towed Array reduced
+* (Fix) Enchanced Wake Homing torpedo behavior, fixed bug that could cause jamming of WH torpedoes
+* (New) Removed vessel list
+
 # DotMod 0.2
 ## DotMod 0.2b
 **DANGER - DOT MOD 0.2b WILL BREAK YOUR SAVES FROM 0.2a!**
