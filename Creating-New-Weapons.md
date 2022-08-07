@@ -144,7 +144,7 @@ Navigate to the `Assets/Models` folder we created in Step 0 and click `Export FB
 
 That's it! Model exported!
 
-## Step 6 - Unity Editor Preparation and Export
+# Step 6 - Unity Editor Preparation and Export
 
 Now we move back to Unity, because of where we saved our model and textures they should have been automatically imported! I have a folder called `Materials` in the Model folder and a model called `usn_sea_lance`
 
